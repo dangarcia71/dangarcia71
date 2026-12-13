@@ -5,7 +5,9 @@
 
 **You've spent all year making commits. Now destroy them!**
 
-![Commit Invaders Demo](./assets/commit-invaders-demo.svg)
+[![Commit Invaders Demo](./assets/commit-invaders-demo.svg)](https://dangarcia71.github.io/commit-invaders/)
+
+### [🕹️ INSERT COIN — PLAY NOW!](https://dangarcia71.github.io/commit-invaders/)
 
 **One file. 64K. Zero dependencies. Pure arcade.**
 
