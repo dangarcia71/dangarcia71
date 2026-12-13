@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there! 👋 Please insert coin! 🕹️
 
 
 ## 🕹️ COMMIT INVADERS — 64K EDITION
