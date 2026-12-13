@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://dangarcia71.github.io/commit-invaders/">
-    <img src="./assets/cover.png"
+        <img src="https://raw.githubusercontent.com/dangarcia71/commit-invaders/main/assets/cover.png"
          alt="Commit Invaders — 64K Edition"
          width="90%" />
   </a>
