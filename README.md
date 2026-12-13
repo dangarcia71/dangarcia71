@@ -1,7 +1,12 @@
 ## Hi there! 👋 Please insert coin! 🕹️
 
-
-## 🕹️ COMMIT INVADERS — 64K EDITION
+<p align="center">
+  <a href="https://dangarcia71.github.io/commit-invaders/">
+    <img src="./assets/cover.png"
+         alt="Commit Invaders — 64K Edition"
+         width="90%" />
+  </a>
+</p>
 
 **You've spent all year making commits. Now destroy them!**
 
@@ -11,3 +16,4 @@
 
 **One file. 64K. Zero dependencies. Pure arcade.**
 
+[Source code](https://github.com/dangarcia71/commit-invaders)
